@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/</loc>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editor.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/wajib-livestock-management.webp</image:loc></image:image>
@@ -22,5 +23,9 @@
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-hair-care.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/wajib-livestock-ear-tag.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/viral-naturals-product-launch.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/contact.html</loc>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
   </url>
 </urlset>
