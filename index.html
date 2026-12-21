@@ -113,6 +113,15 @@
 .contact .phone-line{display:flex;align-items:baseline;gap:4px 13px;flex-wrap:wrap;margin:14px 0 0}
 .contact .phone-line a{margin:0}.contact .phone-line .direct-chat{font-size:.95rem;letter-spacing:0;color:#ffa477}.direct-chat:hover{text-decoration:underline}
 @media(max-width:900px){.person-link img{width:65px}.contact .person-link{gap:14px}.contact .person-link small{font-size:.86rem}}
+
+#services{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.5vw;padding:12px 0 17px}
+#services a{display:block;padding:15px 0}
+#services b{display:flex;justify-content:space-between;gap:6px;font-size:clamp(1rem,1.35vw,1.3rem);font-weight:500;letter-spacing:-.03em;line-height:1.2}
+#services span{color:var(--accent);font-size:1.12em}
+#services small{display:block;margin:6px 0 0;font-size:.88rem;color:var(--soft);line-height:1.4}
+#services a:hover b,.service-ref{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+@media(max-width:980px){#services{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6vw}#services a:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:520px){#services{padding:3px 0 7px}#services b{font-size:1rem}#services small{font-size:.81rem}}
 </style>
 </head>
 <body>
@@ -177,10 +186,16 @@
 </div>
 </div>
 </section>
+<div id="services" class="wrap" role="region" aria-label="Creative services in Lahore">
+<a href="https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html"><b>Video editing <span aria-hidden="true">↗</span></b><small>YouTube, podcasts &amp; Reels</small></a>
+<a href="https://johnwicka392-tech.github.io/syed-meesam-abbas/videography.html"><b>Videography <span aria-hidden="true">↗</span></b><small>Product shoots &amp; interviews</small></a>
+<a href="https://johnwicka392-tech.github.io/syed-meesam-abbas/graphic-design.html"><b>Graphic design <span aria-hidden="true">↗</span></b><small>Social posts, banners &amp; ads</small></a>
+<a href="https://johnwicka392-tech.github.io/syed-meesam-abbas/social-media-marketing.html"><b>Social media marketing <span aria-hidden="true">↗</span></b><small>Facebook &amp; Instagram campaigns</small></a>
+</div>
 <section id="work" class="wrap page" aria-labelledby="work-title">
 <div class="workhead"><h2 id="work-title">Video <i>editing</i><sup>08</sup></h2>
 <div id="filters" aria-label="Filter projects" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Brand ads</button><button aria-pressed="false">Reels</button><button aria-pressed="false">Podcast</button></div></div>
-<p class="section-copy">Looking for the best video editor in Lahore for your project? For a short Instagram reel, start with my 25-second fitness edit for Traino.Live. For a YouTube interview, watch my edit of Hum Aur Aap for PNY Trainings.</p>
+<p class="section-copy">Looking for the best video editor in Lahore for your project? For a short Instagram reel, start with my 25-second fitness edit for Traino.Live. For a YouTube interview, watch my edit of Hum Aur Aap for PNY Trainings. Explore my <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html">video editing services</a>.</p>
 <div id="projects">
 <a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1V28c4EhQvO_JqmzqdxeNmbG9Nh36Uxfy/view" aria-haspopup="dialog" aria-label="Play Starts Digital – Digital marketing reel, 0:36">
 <span class="poster"><img alt="Presenter seated behind a laptop in the Starts Digital marketing reel" src="starts-digital-marketing.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:36</span></span>
@@ -221,7 +236,7 @@
 <option value="4">Viral Naturals</option>
 </select><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></label>
 </div>
-<p class="section-copy">I designed Facebook posts about plant nutrition and lawn care for Black Gold Fertilizer. For Traino.Live, I used gym photography and bold type to promote live coaching.</p>
+<p class="section-copy">I designed Facebook posts about plant nutrition and lawn care for Black Gold Fertilizer. For Traino.Live, I used gym photography and bold type to promote live coaching. See how I approach <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/graphic-design.html">social media post design</a>.</p>
 <div class="art-grid" id="art-grid">
 <figure class="art" data-brand="0">
 <button class="piece" aria-label="View Black Gold Fertilizer — Plant nutrition" aria-haspopup="dialog"><img src="black-gold-fertilizer-plant-nutrition-preview.webp" data-full="black-gold-fertilizer-plant-nutrition.jpg" loading="lazy" decoding="async" alt="Black Gold fertilizer pellets and flowering plants in a sunlit garden" width="560" height="560"><span class="inspect"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg></span></button>
@@ -270,10 +285,10 @@
 <div class="bio">
 <div class="eyebrow">About me</div>
 <h2 id="about-title">Behind the <i>edit</i></h2>
-<p>I’m Syed Meesam Abbas, a video editor, videographer and graphic designer based in Lahore, Pakistan. Over the past five years, I’ve worked on product campaigns, social videos and long-form podcasts.</p>
+<p>I’m Syed Meesam Abbas, a freelance video editor in Lahore, Pakistan. I also work as a videographer and graphic designer. Over the past five years, I’ve worked on product campaigns, social videos and long-form podcasts.</p>
 <p>When choosing the best agency in Lahore for a product launch, ask to see a video ad and a social post from the same campaign. I can work with you or your agency to film product close-ups, edit the ad and design matching posts for Instagram and Facebook.</p>
-<details open><summary>Videography &amp; camera operation</summary><p>I plan the shot, set the lighting and handle framing, focus and camera movement for product shoots, interviews and promotional videos.</p></details>
-<details><summary>Digital marketing</summary><p>I plan content for Facebook and Instagram, design ad creatives and manage social pages. I adapt each campaign into reels, feed posts and story formats.</p></details>
+<details open><summary>Videography &amp; camera operation</summary><p>I plan the shot, set the lighting and handle framing, focus and camera movement for <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/videography.html">product shoots and interviews in Lahore</a>.</p></details>
+<details><summary>Digital marketing</summary><p>My <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/social-media-marketing.html">social media marketing</a> work includes planning content, designing ads and managing Facebook and Instagram pages. I adapt each campaign for Reels, feed posts and Stories.</p></details>
 <details><summary>Graphic design</summary><p>I design product ads, social media posts, banners and campaign graphics, adapting the typography and colour palette to each brand.</p></details>
 <details><summary>Video editing &amp; motion graphics</summary><p>I edit YouTube videos, podcasts and short ads, combining sound design and colour grading with animated titles, visual effects and 2D or 3D animation.</p></details>
 <details><summary>Brands &amp; campaigns</summary><p>Starts Digital, Traino.Live, My Coach Live, Black Gold Fertilizer, Wajib Livestock, PNY Trainings and Rapidline Immigration.</p></details>
