@@ -136,6 +136,9 @@ address{margin-top:17px;padding-top:15px}.number{margin-inline:auto}.email{font-
 .actions{display:grid;grid-template-columns:1fr 1fr;margin-top:20px}.button:last-child{grid-column:1/-1}.button{padding-inline:9px}
 footer{justify-content:center;flex-direction:column;padding-block:18px;gap:13px}
 }
+.expertise{display:flex;justify-content:space-between;align-items:center;gap:8px 22px;flex-wrap:wrap;border-top:1px solid var(--line);padding-block:15px}
+.expertise a{padding:8px 0;font-size:.96rem}.expertise a::after{content:" ↗";color:var(--orange)}
+@media(max-width:670px){.expertise{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.expertise a{font-size:.86rem}}
 </style>
 </head>
 <body>
@@ -148,7 +151,7 @@ footer{justify-content:center;flex-direction:column;padding-block:18px;gap:13px}
 <div>
 <p class="tag">Lahore, Pakistan</p>
 <h1>Syed Meesam <i>Abbas</i></h1>
-<p class="role">Video Editor &amp; Graphic Designer</p>
+<p class="role">Video Editor &amp; Graphic Designer in Lahore</p>
 <address>
 <p>Meesam’s phone and WhatsApp number</p>
 <a class="number" href="tel:+923065076814">+92 306 5076814</a>
@@ -161,6 +164,9 @@ footer{justify-content:center;flex-direction:column;padding-block:18px;gap:13px}
 </div>
 </div>
 </main>
+<nav class="wrap expertise" aria-label="Explore Meesam’s work">
+<a href="video-editing.html">Video editing</a><a href="videography.html">Lahore video shoots</a><a href="graphic-design.html">Graphic design</a><a href="social-media-marketing.html#agency">Agency projects</a>
+</nav>
 <footer class="wrap"><a class="brief" href="./#contact">Send me a project brief <i>↗</i></a>
 <div class="social"><a href="https://www.instagram.com/syedmeesamabbas10/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/in/syed-meesam-abbas-a5241033a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
 </footer>
