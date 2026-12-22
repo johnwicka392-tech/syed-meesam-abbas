@@ -90,3 +90,12 @@ body:has(.screen[open]){overflow:hidden}
 @media(max-width:365px){.cut-grid .cut,.pair .cut{grid-template-columns:1fr}.cut-grid .still,.pair .still{max-width:100%;width:100%}.cut-grid .still img,.pair .still img{aspect-ratio:4/5}.pair .square-cut .still img{aspect-ratio:1}}
 @media(prefers-reduced-motion:no-preference){.still img{transition:transform .22s}.still:hover img{transform:scale(1.035)}}
 
+
+/* Give the square cutouts the same headroom and arch as the camera portrait. */
+.portrait .role{padding-top:9%}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:min(6vw,84px)}
+.feature h2{margin-bottom:20px}
+.feature p{font-size:clamp(1.04rem,1.27vw,1.2rem);max-width:46ch}
+.feature .square{max-width:370px}
+@media(min-width:721px){.feature .sample{grid-row:1;grid-column:1}}
+@media(max-width:720px){.feature{grid-template-columns:1fr;gap:26px}}
