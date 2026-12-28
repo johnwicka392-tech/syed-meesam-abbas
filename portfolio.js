@@ -31,6 +31,7 @@ let group=clips, cursor=0;
 function populate(filter){
  group=clips.filter(card=>{
   card.hidden=filter!=='All'&&card.dataset.kind!==filter;
+  if(card.parentElement?.classList.contains('clip'))card.parentElement.hidden=card.hidden;
   return !card.hidden;
  });
  projects.classList.toggle('single',group.length===1);

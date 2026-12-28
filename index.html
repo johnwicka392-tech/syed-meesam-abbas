@@ -243,6 +243,12 @@
 @media(max-width:980px){#services{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6vw}#services a:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:520px){#services{padding:3px 0 7px}#services b{font-size:1rem}#services small{font-size:.81rem}}
 a.skill:hover,a.skill:focus-visible{border-color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.clip{min-width:0}
+.clip:has(>.project[hidden]),.project[hidden]+.clip-more{display:none}
+.clip-more{display:inline-flex;align-items:center;gap:7px;min-height:38px;font-size:.9rem;font-weight:500}
+.clip-more span{color:var(--accent);font-size:1.1em}
+.clip-more:hover,.clip-more:focus-visible{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+#projects{row-gap:clamp(16px,2.2vw,28px)}
 </style>
 </head>
 <body>
@@ -318,30 +324,38 @@ a.skill:hover,a.skill:focus-visible{border-color:var(--accent);text-decoration:u
 <div id="filters" aria-label="Filter projects" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Brand ads</button><button aria-pressed="false">Reels</button><button aria-pressed="false">Podcast</button></div></div>
 <p class="section-copy">Looking for the best video editor in Lahore for your project? Compare my <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html#podcast">podcast editing for PNY Trainings</a> with the pace of my <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html#reels">Instagram Reels and product ads</a>. Still planning the shoot? See how I’d <a class="service-ref" href="https://johnwicka392-tech.github.io/syed-meesam-abbas/videography.html#interviews">film a corporate interview</a>.</p>
 <div id="projects">
-<a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1V28c4EhQvO_JqmzqdxeNmbG9Nh36Uxfy/view" aria-haspopup="dialog" aria-label="Play Starts Digital – Digital marketing reel, 0:36">
+<article class="clip"><a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1V28c4EhQvO_JqmzqdxeNmbG9Nh36Uxfy/view" aria-haspopup="dialog" aria-label="Play Starts Digital – Digital marketing reel, 0:36">
 <span class="poster"><img alt="Presenter seated behind a laptop in the Starts Digital marketing reel" src="starts-digital-marketing.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:36</span></span>
 <strong>Starts Digital</strong><small>Digital marketing reel</small></a>
-<a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1Jo6LWV-r9QqAvU04OV-N3eUXZZycpeXt/view" aria-haspopup="dialog" aria-label="Play Black Gold Fertilizer – Houseplant campaign, 0:33">
+<a class="clip-more" href="starts-digital-marketing-reel.html" aria-label="View project and editing notes for Starts Digital Marketing Reel">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1Jo6LWV-r9QqAvU04OV-N3eUXZZycpeXt/view" aria-haspopup="dialog" aria-label="Play Black Gold Fertilizer – Houseplant campaign, 0:33">
 <span class="poster"><img alt="Presenter holding a potted houseplant in a Black Gold ad" src="black-gold-houseplants.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:33</span></span>
 <strong>Black Gold Fertilizer</strong><small>Houseplant campaign</small></a>
-<a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1SnezlA96rtBs828_yORR0Cb-WzrdXx9z/view" aria-haspopup="dialog" aria-label="Play Traino.Live – Fitness coaching reel, 0:25">
+<a class="clip-more" href="black-gold-houseplant-ad.html" aria-label="View project and editing notes for Black Gold Houseplant Video Ad">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1SnezlA96rtBs828_yORR0Cb-WzrdXx9z/view" aria-haspopup="dialog" aria-label="Play Traino.Live – Fitness coaching reel, 0:25">
 <span class="poster"><img alt="Traino.Live coach speaking in a gym with question marks around him" src="traino-live-fitness.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:25</span></span>
 <strong>Traino.Live</strong><small>Fitness coaching reel</small></a>
-<a class="project" data-kind="Podcast" href="https://drive.google.com/file/d/1aYa66-Oe1fQxZqOcTjJdRDRNWA6VEDjJ/view" aria-haspopup="dialog" aria-label="Play PNY Trainings – Hum Aur Aap podcast, 7:54">
+<a class="clip-more" href="traino-live-fitness-reel.html" aria-label="View project and editing notes for Traino.Live Fitness Reel">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Podcast" href="https://drive.google.com/file/d/1aYa66-Oe1fQxZqOcTjJdRDRNWA6VEDjJ/view" aria-haspopup="dialog" aria-label="Play PNY Trainings – Hum Aur Aap podcast, 7:54">
 <span class="poster"><img alt="Guest at the studio microphone on Hum Aur Aap" src="pny-hum-aur-aap-podcast.webp" loading="lazy" decoding="async" width="854" height="480" style="object-position:56% center"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">7:54</span></span>
 <strong>PNY Trainings</strong><small>Hum Aur Aap podcast</small></a>
-<a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1O9tSO3tlR7m-0PqVuCq6nWhpLoHWKrg7/view" aria-haspopup="dialog" aria-label="Play Wajib Livestock – Livestock management ad, 0:48">
+<a class="clip-more" href="pny-hum-aur-aap-podcast.html" aria-label="View project and editing notes for Hum Aur Aap Podcast for PNY Trainings">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1O9tSO3tlR7m-0PqVuCq6nWhpLoHWKrg7/view" aria-haspopup="dialog" aria-label="Play Wajib Livestock – Livestock management ad, 0:48">
 <span class="poster"><img alt="Three livestock specialists in white coats at a farm" src="wajib-livestock-management.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:48</span></span>
 <strong>Wajib Livestock</strong><small>Livestock management ad</small></a>
-<a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1R3jBi6MQiy6uApjd_ggJKTCwtbQE3hAL/view" aria-haspopup="dialog" aria-label="Play My Coach Live – Workout commentary, 1:01">
+<a class="clip-more" href="wajib-livestock-video.html" aria-label="View project and editing notes for Wajib Livestock Management Video Ad">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1R3jBi6MQiy6uApjd_ggJKTCwtbQE3hAL/view" aria-haspopup="dialog" aria-label="Play My Coach Live – Workout commentary, 1:01">
 <span class="poster"><img alt="Coach reacting to a gym exercise in a split-screen workout video" src="my-coach-live-workout.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">1:01</span></span>
 <strong>My Coach Live</strong><small>Workout commentary</small></a>
-<a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1teXfmZRGOtCYD8m4A2BqQiVWNHfLq1sp/view" aria-haspopup="dialog" aria-label="Play Starts Digital – Meta ads reel, 0:33">
+<a class="clip-more" href="my-coach-live-workout.html" aria-label="View project and editing notes for My Coach Live Workout Commentary">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Reels" href="https://drive.google.com/file/d/1teXfmZRGOtCYD8m4A2BqQiVWNHfLq1sp/view" aria-haspopup="dialog" aria-label="Play Starts Digital – Meta ads reel, 0:33">
 <span class="poster"><img alt="Starts Digital presenter explaining Meta advertising" src="starts-digital-meta-ads.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:33</span></span>
 <strong>Starts Digital</strong><small>Meta ads reel</small></a>
-<a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1OzG5iibVPK0ePj99aNvI5xGmh9--xFjp/view" aria-haspopup="dialog" aria-label="Play Black Gold Fertilizer – Organic pellet campaign, 0:48">
+<a class="clip-more" href="starts-digital-meta-ads.html" aria-label="View project and editing notes for Starts Digital Meta Ads Explainer">View project <span aria-hidden="true">↗</span></a></article>
+<article class="clip"><a class="project" data-kind="Brand ads" href="https://drive.google.com/file/d/1OzG5iibVPK0ePj99aNvI5xGmh9--xFjp/view" aria-haspopup="dialog" aria-label="Play Black Gold Fertilizer – Organic pellet campaign, 0:48">
 <span class="poster"><img alt="Black Gold organic fertilizer bags arranged in front of a presenter" src="black-gold-fertilizer-pellets.webp" loading="lazy" decoding="async" width="480" height="854"><span class="control"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="duration">0:48</span></span>
 <strong>Black Gold Fertilizer</strong><small>Organic pellet campaign</small></a>
+<a class="clip-more" href="black-gold-organic-pellets.html" aria-label="View project and editing notes for Black Gold Organic Fertilizer Video Ad">View project <span aria-hidden="true">↗</span></a></article>
 </div>
 <div class="archive"><a class="outline" href="https://johnwicka392-tech.github.io/syed-meesam-/" target="_blank" rel="noopener"><svg><use href="#grid"/></svg>Explore more video projects</a></div>
 </section>

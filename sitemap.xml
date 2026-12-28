@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editor.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplants.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-meta-ads.webp</image:loc></image:image>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/videography.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplants.webp</image:loc></image:image>
   </url>
@@ -55,12 +55,100 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/social-media-marketing.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-weight-training.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-social-media-marketing.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-coaching.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-marketing.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-meta-ads.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-marketing-reel.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-marketing.webp</video:thumbnail_loc>
+      <video:title>Starts Digital Marketing Reel</video:title>
+      <video:description>Watch a 36-second marketing Reel for Starts Digital. Lahore video editor Syed Meesam Abbas uses oversized type behind a seated presenter.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1V28c4EhQvO_JqmzqdxeNmbG9Nh36Uxfy/preview</video:player_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplant-ad.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplants.webp</video:thumbnail_loc>
+      <video:title>Black Gold Houseplant Video Ad</video:title>
+      <video:description>Watch a 33-second houseplant ad for Black Gold Fertilizer. Syed Meesam Abbas shows how the presenter, plants and graphics fit a vertical product video.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1Jo6LWV-r9QqAvU04OV-N3eUXZZycpeXt/preview</video:player_loc>
+      <video:duration>33</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness-reel.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</video:thumbnail_loc>
+      <video:title>Traino.Live Fitness Reel</video:title>
+      <video:description>Watch the 25-second Traino.Live coaching Reel edited by Syed Meesam Abbas. See how animated text and a trainer’s gesture introduce a fitness question.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1SnezlA96rtBs828_yORR0Cb-WzrdXx9z/preview</video:player_loc>
+      <video:duration>25</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/pny-hum-aur-aap-podcast.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/pny-hum-aur-aap-podcast.webp</video:thumbnail_loc>
+      <video:title>Hum Aur Aap Podcast for PNY Trainings</video:title>
+      <video:description>Watch the full 7-minute, 54-second Hum Aur Aap interview for PNY Trainings. A podcast editing sample from Syed Meesam Abbas in Lahore.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1aYa66-Oe1fQxZqOcTjJdRDRNWA6VEDjJ/preview</video:player_loc>
+      <video:duration>474</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/wajib-livestock-video.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/wajib-livestock-management.webp</video:thumbnail_loc>
+      <video:title>Wajib Livestock Management Video Ad</video:title>
+      <video:description>Watch a 48-second farm video for Wajib Livestock Management edited by Syed Meesam Abbas. The vertical ad pairs a team shot with an animated headline.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1O9tSO3tlR7m-0PqVuCq6nWhpLoHWKrg7/preview</video:player_loc>
+      <video:duration>48</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/my-coach-live-workout.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/my-coach-live-workout.webp</video:thumbnail_loc>
+      <video:title>My Coach Live Workout Commentary</video:title>
+      <video:description>Watch a 61-second workout commentary edit for My Coach Live. Syed Meesam Abbas pairs a coach’s reaction with the exercise in a single vertical frame.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1R3jBi6MQiy6uApjd_ggJKTCwtbQE3hAL/preview</video:player_loc>
+      <video:duration>61</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-meta-ads.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-meta-ads.webp</video:thumbnail_loc>
+      <video:title>Starts Digital Meta Ads Explainer</video:title>
+      <video:description>Watch a 33-second Meta ads explainer for Starts Digital. Video editor Syed Meesam Abbas pairs a presenter with timed text and Roman Urdu captions.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1teXfmZRGOtCYD8m4A2BqQiVWNHfLq1sp/preview</video:player_loc>
+      <video:duration>33</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-organic-pellets.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-fertilizer-pellets.webp</video:thumbnail_loc>
+      <video:title>Black Gold Organic Fertilizer Video Ad</video:title>
+      <video:description>Watch a 48-second product ad for Black Gold Fertilizer edited by Syed Meesam Abbas. See how the headline and packaging share a vertical frame.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/1OzG5iibVPK0ePj99aNvI5xGmh9--xFjp/preview</video:player_loc>
+      <video:duration>48</video:duration>
+    </video:video>
   </url>
 </urlset>
