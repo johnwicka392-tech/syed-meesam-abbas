@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editor.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
@@ -27,12 +27,12 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/contact.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/video-editing.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplants.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/starts-digital-meta-ads.webp</image:loc></image:image>
@@ -41,13 +41,13 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/videography.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-houseplants.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/graphic-design.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-graphic-designer.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/black-gold-hair-oil.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/viral-naturals-product-launch.jpg</image:loc></image:image>
@@ -55,7 +55,7 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/social-media-marketing.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-weight-training.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-social-media-marketing.webp</image:loc></image:image>
@@ -150,5 +150,15 @@
       <video:player_loc>https://drive.google.com/file/d/1OzG5iibVPK0ePj99aNvI5xGmh9--xFjp/preview</video:player_loc>
       <video:duration>48</video:duration>
     </video:video>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-ur.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
   </url>
 </urlset>
