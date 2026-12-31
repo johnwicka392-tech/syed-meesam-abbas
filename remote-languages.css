@@ -1,0 +1,35 @@
+/* Locale navigation and time comparison */
+.languages{position:relative;font:1rem/1.5 Arial,sans-serif}
+.languages summary{display:flex;gap:7px;align-items:center;cursor:pointer;list-style:none;border:1px solid var(--line);border-radius:40px;padding:7px 12px;font-size:.9rem}
+.languages summary::-webkit-details-marker{display:none}
+.languages summary svg{color:var(--orange)}
+.languages summary:after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-1px) rotate(45deg);margin-inline-start:3px}
+.languages[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.languages>div{position:absolute;z-index:5;inset-inline-end:0;top:calc(100% + 9px);min-width:168px;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 28px #0002;padding:7px}
+header nav .languages>div>a{display:block;padding:8px 14px;text-align:start;border-radius:8px;min-height:40px}
+.languages a[aria-current],.languages a:hover{background:color-mix(in srgb,var(--orange) 9%,var(--bg));color:var(--orange)}
+.planner{padding:0 0 24px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.planner[hidden],.planner [hidden],.zone [hidden]{display:none}
+.planner :is(h3,p){margin:0 0 12px}
+.planner p{font-size:1rem;line-height:1.5}
+.fields,.comparison{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.fields label,.comparison span{min-width:0;font-size:.88rem;color:var(--soft)}
+.fields select{font:inherit;color:var(--ink);width:100%;display:block;margin-top:5px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:10px 9px;min-height:46px;text-overflow:ellipsis}
+.fields select:focus-visible,.languages summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.comparison{margin-top:18px}.comparison bdi{color:var(--orange);font-size:1.1rem;display:block;font-variant-numeric:tabular-nums}
+:lang(ar),:lang(hi){letter-spacing:normal}
+html:is([lang=ar],[lang=hi]) body{line-height:1.85}
+html:is([lang=ar],[lang=hi]) :is(h1,h2,h3,p,.kicker,.languages summary){font-family:Tahoma,Arial,sans-serif;letter-spacing:normal}
+html:is([lang=ar],[lang=hi]) :is(h1,h2,h3){line-height:1.4}
+html:is([lang=ar],[lang=hi]) i{font-style:normal}
+html:is([lang=ar],[lang=hi],[lang=ur]) .kicker{font-size:1rem}
+html:is([lang=ar],[lang=hi],[lang=ur]) .planner :is(label,p,span){font-size:1.05rem;line-height:1.8}
+html:not([lang=en]):not([lang=ur]) .hero h1{font-size:clamp(2.6rem,5.1vw,4.75rem);line-height:1.08;overflow-wrap:anywhere}
+html:is([lang=ar],[lang=hi]) .hero h1:lang(ar),html[lang=hi] .hero h1:lang(hi){line-height:1.45}
+.hero h1:lang(de){font-size:clamp(2rem,4.2vw,4.2rem)!important}
+main :is(h2,h3,.row a){overflow-wrap:anywhere}
+main .row a{min-width:0}
+[dir=rtl] .cut h3{text-align:right}
+@media(max-width:830px){header nav>a:first-child{display:none}.languages summary{font-size:.87rem}}
+@media(max-width:480px){.languages summary{padding:7px 10px}.languages>div{inset-inline-end:-32px}.fields{grid-template-columns:1fr;gap:10px}header nav{gap:10px}.hero h1:lang(de){font-size:clamp(1.75rem,8.4vw,2.4rem)!important}}
+@media(max-width:400px){header nav>a:last-child{display:none}.languages>div{inset-inline-end:0}html:not([lang=en]):not([lang=ur]) .hero h1{font-size:11vw}}

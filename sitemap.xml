@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editor.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-videographer.webp</image:loc></image:image>
@@ -153,12 +153,12 @@
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-ur.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
   </url>
   <url>
@@ -167,5 +167,35 @@
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-fitness.webp</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-coaching.jpg</image:loc></image:image>
     <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/traino-live-weight-training.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-ar.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-es.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-fr.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-pt.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-de.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/remote-video-editor-hi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://johnwicka392-tech.github.io/syed-meesam-abbas/syed-meesam-abbas-video-editing.webp</image:loc></image:image>
   </url>
 </urlset>
